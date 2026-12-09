@@ -1,0 +1,13 @@
+{
+  "name": "AI Agent Mobile Environment",
+  "image": "mcr.microsoft.com/devcontainers/python:3.11",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "ms-python.python",
+        "ms-python.vscode-pylance"
+      ]
+    }
+  },
+  "postCreateCommand": "pip install langchain openai llama-cpp-python"
+}
